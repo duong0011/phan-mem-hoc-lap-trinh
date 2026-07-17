@@ -56,13 +56,16 @@ namespace Project.CppLearning
             runButton = run;
             stepButton = step;
             resetButton = reset;
-            nodeBackgrounds = nodes;
+            nodeBackgrounds = nodes ?? new List<Image>();
             valueAText = valueA;
             valueBText = valueB;
             valueSumText = valueSum;
             consoleText = console;
             explanationText = explanation;
             statusBadgeText = statusBadge;
+
+            WireButtons();
+            ResetSimulation();
         }
 
         private void Awake()
@@ -99,6 +102,30 @@ namespace Project.CppLearning
             {
                 resetButton.onClick.RemoveListener(ResetSimulation);
                 resetButton.onClick.AddListener(ResetSimulation);
+            }
+        }
+
+        private void OnDestroy()
+        {
+            StopRunRoutine();
+            UnwireButtons();
+        }
+
+        private void UnwireButtons()
+        {
+            if (runButton != null)
+            {
+                runButton.onClick.RemoveListener(RunSimulation);
+            }
+
+            if (stepButton != null)
+            {
+                stepButton.onClick.RemoveListener(StepSimulation);
+            }
+
+            if (resetButton != null)
+            {
+                resetButton.onClick.RemoveListener(ResetSimulation);
             }
         }
 
