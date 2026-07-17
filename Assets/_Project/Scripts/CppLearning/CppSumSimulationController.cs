@@ -51,6 +51,8 @@ namespace Project.CppLearning
             TMP_Text explanation,
             TMP_Text statusBadge)
         {
+            UnwireButtons();
+
             inputAField = inputA;
             inputBField = inputB;
             runButton = run;
@@ -220,6 +222,11 @@ namespace Project.CppLearning
 
         private void SyncNodeColors()
         {
+            if (nodeBackgrounds == null)
+            {
+                return;
+            }
+
             for (int i = 0; i < nodeBackgrounds.Count; i++)
             {
                 Image node = nodeBackgrounds[i];
