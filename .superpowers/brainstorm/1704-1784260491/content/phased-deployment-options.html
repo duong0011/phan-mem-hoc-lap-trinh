@@ -1,0 +1,64 @@
+<h2>Chon cach ve luong trien khai theo giai doan</h2>
+<p class="subtitle">Duoi day la 3 cach trinh bay so do rieng cho roadmap phat trien phan mem mo phong hoc C++ bang flowchart.</p>
+
+<div class="cards">
+  <div class="card" data-choice="recommended-roadmap" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">A. Roadmap ngang co moc giao</div>
+        <div class="mockup-body">
+          <div style="display:flex;gap:10px;align-items:center;overflow:hidden">
+            <div style="padding:10px;border-radius:10px;background:#dbeafe;border:1px solid #60a5fa;min-width:110px;text-align:center">Giai doan 1<br><strong>MVP loi</strong></div>
+            <div>-></div>
+            <div style="padding:10px;border-radius:10px;background:#e0f2fe;border:1px solid #38bdf8;min-width:110px;text-align:center">Giai doan 2<br><strong>Thuat toan</strong></div>
+            <div>-></div>
+            <div style="padding:10px;border-radius:10px;background:#ecfeff;border:1px solid #22d3ee;min-width:110px;text-align:center">Giai doan 3-5<br><strong>Mo rong</strong></div>
+          </div>
+          <p style="margin-top:12px">Moi giai doan co dau vao, dau ra va dieu kien chuyen tiep.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A. Roadmap ngang (de xuat)</h3>
+      <p>Phu hop nhat neu file dung de bao cao/bao ve: nhin nhanh thu tu, san pham ban giao, va phu thuoc giua cac giai doan.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="swimlane" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">B. Swimlane theo nhom viec</div>
+        <div class="mockup-body">
+          <div style="display:grid;grid-template-columns:90px repeat(3,1fr);gap:6px;font-size:13px">
+            <strong>UI</strong><span style="background:#dbeafe;padding:7px;border-radius:8px">Shell</span><span style="background:#dbeafe;padding:7px;border-radius:8px">Module</span><span style="background:#dbeafe;padding:7px;border-radius:8px">Polish</span>
+            <strong>Data</strong><span style="background:#dcfce7;padding:7px;border-radius:8px">Lesson</span><span style="background:#dcfce7;padding:7px;border-radius:8px">Quiz</span><span style="background:#dcfce7;padding:7px;border-radius:8px">Authoring</span>
+            <strong>Runtime</strong><span style="background:#fef3c7;padding:7px;border-radius:8px">Playback</span><span style="background:#fef3c7;padding:7px;border-radius:8px">Loop/If</span><span style="background:#fef3c7;padding:7px;border-radius:8px">Tests</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B. Swimlane</h3>
+      <p>Tot de quan ly cong viec ky thuat song song, nhung hoi dai va kho doc hon neu chi can so do trien khai tong quan.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="milestone-gate" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div class="mockup">
+        <div class="mockup-header">C. Milestone gate</div>
+        <div class="mockup-body">
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <div style="padding:9px;border-radius:8px;background:#f1f5f9">Build -> Verify -> Release MVP</div>
+            <div style="padding:9px;border-radius:8px;background:#f1f5f9">Expand lessons -> Verify -> Release Algorithm</div>
+            <div style="padding:9px;border-radius:8px;background:#f1f5f9">Add labs/tools -> Verify -> Release Full</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C. Milestone gate</h3>
+      <p>Nhấn mạnh kiểm thử và điều kiện nghiệm thu sau mỗi giai đoạn, hợp khi cần quản trị rủi ro nhiều hơn trình bày sản phẩm.</p>
+    </div>
+  </div>
+</div>

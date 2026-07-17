@@ -1,0 +1,78 @@
+:root {
+  --primary-blue: #3b82f6;
+  --node-inactive: #64748b;
+  --node-active: #3b82f6;
+  --node-bg: #f8fafc;
+}
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+/* Flowchart Styles */
+.flow-node {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+}
+.flow-node.active rect,
+.flow-node.active polygon {
+  fill: rgba(59, 130, 246, 0.1);
+  stroke: var(--primary-blue);
+  stroke-width: 3px;
+  filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.3));
+}
+.flow-node.active text {
+  fill: var(--primary-blue);
+  font-weight: 700;
+}
+/* Pulse animation for the active node */
+@keyframes pulse-node {
+  0% { stroke-opacity: 1; stroke-width: 3px; }
+  50% { stroke-opacity: 0.6; stroke-width: 5px; }
+  100% { stroke-opacity: 1; stroke-width: 3px; }
+}
+.flow-node.active rect,
+.flow-node.active polygon {
+  animation: pulse-node 2s infinite ease-in-out;
+}
+/* Terminal Styles */
+#console-output {
+  font-family: 'Fira Code', monospace;
+  scrollbar-width: thin;
+  scrollbar-color: #334155 transparent;
+}
+#console-output div::before {
+  content: "> ";
+  color: #64748b;
+}
+/* Input Styles */
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+/* Loading/Running State */
+.is-running #run-btn {
+  opacity: 0.7;
+  pointer-events: none;
+}
+/* Transitions */
+.fade-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.3s ease;
+}
